@@ -1,0 +1,12 @@
+class Solution {
+    public long maxTotalValue(int[] nums, int k) {
+       long max=nums[0];
+       long min=nums[0];
+       for(int x:nums){
+        max=Math.max(max,x);
+        min=Math.min(min,x);
+       }
+       long result=(max-min)*k;
+       return result; 
+    }
+}
